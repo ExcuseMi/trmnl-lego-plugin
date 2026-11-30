@@ -238493,10 +238493,10 @@
     "set_num": "40903-1",
     "name": "Mini Poinsettias",
     "year": 2026,
-    "theme_id": 301,
+    "theme_id": 769,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/40903-1.jpg",
-    "theme": "Other",
+    "theme": "Botanicals",
     "parent_theme": ""
   },
   {
@@ -244020,6 +244020,16 @@
     "parent_theme": "Gear"
   },
   {
+    "set_num": "114817-1",
+    "name": "Minifigure Bookends",
+    "year": 2026,
+    "theme_id": 501,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/114817-1.jpg",
+    "theme": "Gear",
+    "parent_theme": ""
+  },
+  {
     "set_num": "115512-1",
     "name": "Chewbacca Collectable Coin",
     "year": 2026,
@@ -245830,6 +245840,16 @@
     "parent_theme": "Gear"
   },
   {
+    "set_num": "5010880-1",
+    "name": "Retro Space M-Tron",
+    "year": 2026,
+    "theme_id": 598,
+    "num_parts": 150,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010880-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
     "set_num": "5010889-1",
     "name": "Printed Rolltop Backpack - Sunflower",
     "year": 2026,
@@ -246067,6 +246087,16 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/5011101-1.jpg",
     "theme": "Plush Toys",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011153-1",
+    "name": "Nike x LEGO Collection Varsity Elite Backpack",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011153-1.jpg",
+    "theme": "Bags, Totes, & Luggage",
     "parent_theme": "Gear"
   },
   {
