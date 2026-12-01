@@ -64630,16 +64630,6 @@
     "parent_theme": ""
   },
   {
-    "set_num": "llca12-1",
-    "name": "3D Witch",
-    "year": 2004,
-    "theme_id": 230,
-    "num_parts": 103,
-    "img_url": "https://cdn.rebrickable.com/media/sets/llca12-1.jpg",
-    "theme": "Halloween",
-    "parent_theme": "Seasonal"
-  },
-  {
     "set_num": "1110-2",
     "name": "Clikits Merchandiser",
     "year": 2005,
@@ -227596,7 +227586,7 @@
     "theme_id": 774,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/66796-1.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227856,7 +227846,7 @@
     "theme_id": 774,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-0.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227866,7 +227856,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-1.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227876,7 +227866,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-2.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227886,7 +227876,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-3.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227896,7 +227886,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-4.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227906,7 +227896,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-5.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227916,7 +227906,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-6.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227926,7 +227916,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-7.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227936,7 +227926,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-8.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227946,7 +227936,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-9.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227956,7 +227946,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-10.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227966,7 +227956,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-11.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227976,7 +227966,7 @@
     "theme_id": 774,
     "num_parts": 29,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-12.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227986,7 +227976,7 @@
     "theme_id": 774,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-13.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -227996,7 +227986,7 @@
     "theme_id": 774,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-14.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -228006,7 +227996,7 @@
     "theme_id": 774,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/71049-15.jpg",
-    "theme": "Formula 1",
+    "theme": "Formula 1 Series 1",
     "parent_theme": "Collectible Minifigures"
   },
   {
@@ -228734,7 +228724,7 @@
     "name": "Acclamator-Class Assault Ship",
     "year": 2025,
     "theme_id": 158,
-    "num_parts": 450,
+    "num_parts": 452,
     "img_url": "https://cdn.rebrickable.com/media/sets/75404-1.jpg",
     "theme": "Star Wars",
     "parent_theme": ""
@@ -234684,7 +234674,7 @@
     "name": "Holiday Train",
     "year": 2025,
     "theme_id": 227,
-    "num_parts": 0,
+    "num_parts": 131,
     "img_url": "https://cdn.rebrickable.com/media/sets/6606295-1.jpg",
     "theme": "Christmas",
     "parent_theme": "Seasonal"
@@ -239514,7 +239504,7 @@
     "name": "Lionel Messi – Celebration",
     "year": 2026,
     "theme_id": 787,
-    "num_parts": 1428,
+    "num_parts": 1431,
     "img_url": "https://cdn.rebrickable.com/media/sets/43018-1.jpg",
     "theme": "Editions",
     "parent_theme": ""
@@ -240296,6 +240286,16 @@
     "theme_id": 741,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/51305-1.jpg",
+    "theme": "Tabletop Games and Puzzles",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "51311-1",
+    "name": "Minifigures 100-Piece Blind Puzzle Set",
+    "year": 2026,
+    "theme_id": 741,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/51311-1.jpg",
     "theme": "Tabletop Games and Puzzles",
     "parent_theme": "Gear"
   },
@@ -331861,7 +331861,7 @@
   },
   {
     "fig_num": "fig-011243",
-    "name": "Bear with Bow Tie",
+    "name": "Bow Tie Bear",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-011243.jpg",
     "theme": "",
@@ -332165,7 +332165,7 @@
   },
   {
     "fig_num": "fig-011289",
-    "name": "Pug Costume, Bright Light Blue",
+    "name": "Pug Costume Guy",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-011289.jpg",
     "theme": "",
