@@ -49,7 +49,7 @@
   optional: true
 - keyname: themes_rebrickable
   field_type: select
-  name: Filter by Themes – Rebrickable (418)
+  name: Filter by Themes – Rebrickable (421)
   description: Select one or more themes to display. Only applicable when using Rebrickable as your data source.
   multiple: true
   options:
@@ -96,9 +96,9 @@
   - Bluey (12): bluey|1|12
   - Boat (21): boat|1|21
   - Bob the Builder (31): bob-the-builder|1|31
-  - Botanicals (67): botanicals|1|67
+  - Botanicals (68): botanicals|1|68
   - Brick Sketches (8): brick-sketches|1|8
-  - Brickheadz (199): brickheadz|1|199
+  - Brickheadz (202): brickheadz|1|202
   - BrickLink Designer Program (73): bricklink-designer-program|1|73
   - Bricks & More (67): bricks-more|1|67
   - Bricktober (45): bricktober|1|45
@@ -111,11 +111,11 @@
   - Castle (29): castle|1|29
   - Chinese (Lunar) New Year (25): chinese-lunar-new-year|1|25
   - Chinese Traditional Festivals (37): chinese-traditional-festivals|1|37
-  - Christmas (194): christmas|1|194
+  - Christmas (195): christmas|1|195
   - Cities of Wonders (10): cities-of-wonders|1|10
-  - City (253): city|1|253
+  - City (272): city|1|272
   - City Center (21): city-center|1|21
-  - Classic (79): classic|1|79
+  - Classic (80): classic|1|80
   - Classic Basic (52): classic-basic|1|52
   - Classic Castle (8): classic-castle|1|8
   - Classic Space (89): classic-space|1|89
@@ -129,9 +129,10 @@
   - Constraction (16): constraction|1|16
   - Construction (124): construction|1|124
   - Control Lab (7): control-lab|1|7
-  - Creator (224): creator|1|224
-  - Creator 3-in-1 (271): creator-3-in-1|1|271
+  - Creator (227): creator|1|227
+  - Creator 3-in-1 (279): creator-3-in-1|1|279
   - Creator Expert (46): creator-expert|1|46
+  - Cutelings (6): cutelings|1|6
   - Dark Forest (3): dark-forest|1|3
   - DC Comics (8): dc-comics|1|8
   - DC Comics Super Heroes (4): dc-comics-super-heroes|1|4
@@ -147,9 +148,9 @@
   - Dino Island (17): dino-island|1|17
   - Dinosaurs (16): dinosaurs|1|16
   - Discovery (6): discovery|1|6
-  - Disney (71): disney|1|71
+  - Disney (74): disney|1|74
   - Disney 100 (22): disney-100|1|22
-  - Disney Princess (139): disney-princess|1|139
+  - Disney Princess (144): disney-princess|1|144
   - Disney Series 1 (21): disney-series-1|1|21
   - Disney Series 2 (21): disney-series-2|1|21
   - Divers (12): divers|1|12
@@ -160,7 +161,7 @@
   - Dragon Knights (13): dragon-knights|1|13
   - Dreamzzz (65): dreamzzz|1|65
   - Dungeons & Dragons (16): dungeons-dragons|1|16
-  - Duplo (109): duplo|1|109
+  - Duplo (117): duplo|1|117
   - Duplo and Explore (193): duplo-and-explore|1|193
   - Early Creator (35): early-creator|1|35
   - Easter (58): easter|1|58
@@ -185,11 +186,12 @@
   - Forestmen (7): forestmen|1|7
   - Forma (4): forma|1|4
   - Formula 1 Series 1 (17): formula-1-series-1|1|17
+  - Formula 1 Series 2 (2): formula-1-series-2|1|2
   - Fortnite (15): fortnite|1|15
   - Freestyle (64): freestyle|1|64
-  - Friends (694): friends|1|694
+  - Friends (703): friends|1|703
   - Fright Knights (16): fright-knights|1|16
-  - Frozen (36): frozen|1|36
+  - Frozen (39): frozen|1|39
   - Fusion (4): fusion|1|4
   - Futuron (19): futuron|1|19
   - Gabby's Dollhouse (13): gabbys-dollhouse|1|13
@@ -197,14 +199,14 @@
   - Galidor (20): galidor|1|20
   - Games (46): games|1|46
   - Gas Station (6): gas-station|1|6
-  - Gear (425): gear|1|425
+  - Gear (427): gear|1|427
   - Gears (9): gears|1|9
   - Ghostbusters (2): ghostbusters|1|2
   - Gravity Games (10): gravity-games|1|10
   - Guardians of the Galaxy (14): guardians-of-the-galaxy|1|14
   - Halloween (36): halloween|1|36
   - Harbor (25): harbor|1|25
-  - Harry Potter (201): harry-potter|1|201
+  - Harry Potter (203): harry-potter|1|203
   - Harry Potter and Fantastic Beasts Series 1 (25): harry-potter-and-fantastic-beasts-series-1|1|25
   - Harry Potter and Fantastic Beasts Series 2 (19): harry-potter-and-fantastic-beasts-series-2|1|19
   - Hero Factory (34): hero-factory|1|34
@@ -216,10 +218,10 @@
   - Homemaker (32): homemaker|1|32
   - Horizon Adventures (1): horizon-adventures|1|1
   - Hospital (31): hospital|1|31
-  - Houseware (462): houseware|1|462
+  - Houseware (472): houseware|1|472
   - Hydronauts (7): hydronauts|1|7
   - Ice Planet 2002 (10): ice-planet-2002|1|10
-  - Icons (90): icons|1|90
+  - Icons (91): icons|1|91
   - Ideas Books (120): ideas-books|1|120
   - Incredibles 2 (3): incredibles-2|1|3
   - Indiana Jones (20): indiana-jones|1|20
@@ -237,7 +239,7 @@
   - Jurassic World (126): jurassic-world|1|126
   - 'Jurassic World: Fallen Kingdom (3)': jurassic-world-fallen-kingdom|1|3
   - Justice League (16): justice-league|1|16
-  - Key Chain (719): key-chain|1|719
+  - Key Chain (720): key-chain|1|720
   - Kingdoms (17): kingdoms|1|17
   - Knights Kingdom I (20): knights-kingdom-i|1|20
   - Knights Kingdom II (71): knights-kingdom-ii|1|71
@@ -274,7 +276,7 @@
   - Mickey Mouse (15): mickey-mouse|1|15
   - Miles From Tomorrowland (3): miles-from-tomorrowland|1|3
   - Mindstorms (28): mindstorms|1|28
-  - Minecraft (199): minecraft|1|199
+  - Minecraft (207): minecraft|1|207
   - Mini (1): mini|1|1
   - Minions (9): minions|1|9
   - Minitalia (19): minitalia|1|19
@@ -291,7 +293,7 @@
   - Nexo Knights (104): nexo-knights|1|104
   - Nike (5): nike|1|5
   - Ninja (31): ninja|1|31
-  - Ninjago (617): ninjago|1|617
+  - Ninjago (626): ninjago|1|626
   - Non-fiction Books (188): non-fiction-books|1|188
   - NXT (30): nxt|1|30
   - Off-Road (13): off-road|1|13
@@ -322,7 +324,7 @@
   - Primo (114): primo|1|114
   - Prince of Persia (6): prince-of-persia|1|6
   - Princess Castle (6): princess-castle|1|6
-  - Promotional (221): promotional|1|221
+  - Promotional (222): promotional|1|222
   - Protectors (6): protectors|1|6
   - Quatro (9): quatro|1|9
   - Race (16): race|1|16
@@ -364,6 +366,7 @@
   - Series 28 Minifigures (16): series-28-minifigures|1|16
   - Series 29 Minifigures (16): series-29-minifigures|1|16
   - Series 3 Minifigures (19): series-3-minifigures|1|19
+  - Series 30 Minifigures (2): series-30-minifigures|1|2
   - Series 4 Minifigures (19): series-4-minifigures|1|19
   - Series 5 Minifigures (19): series-5-minifigures|1|19
   - Series 6 Minifigures (19): series-6-minifigures|1|19
@@ -383,35 +386,35 @@
   - Space Police II (8): space-police-ii|1|8
   - Space Police III (16): space-police-iii|1|16
   - Space Port (21): space-port|1|21
-  - Speed Champions (116): speed-champions|1|116
+  - Speed Champions (117): speed-champions|1|117
   - Speed Racer (4): speed-racer|1|4
   - Speed Slammers (5): speed-slammers|1|5
   - Speedorz (30): speedorz|1|30
-  - Spider-Man (120): spider-man|1|120
+  - Spider-Man (122): spider-man|1|122
   - Spider-Man - Across the Spider-Verse (17): spider-man-across-the-spider-verse|1|17
-  - Spidey and His Amazing Friends (12): spidey-and-his-amazing-friends|1|12
+  - Spidey and His Amazing Friends (14): spidey-and-his-amazing-friends|1|14
   - SPIKE (32): spike|1|32
   - SpongeBob SquarePants (14): spongebob-squarepants|1|14
   - Sports (4): sports|1|4
   - Spybotics (4): spybotics|1|4
   - Spyrius (9): spyrius|1|9
-  - Star Wars (1001): star-wars|1|1001
-  - Stationery and Office Supplies (720): stationery-and-office-supplies|1|720
+  - Star Wars (1004): star-wars|1|1004
+  - Stationery and Office Supplies (722): stationery-and-office-supplies|1|722
   - Stingrays (5): stingrays|1|5
-  - Storage (168): storage|1|168
+  - Storage (169): storage|1|169
   - Story Books (374): story-books|1|374
   - Stranger Things (1): stranger-things|1|1
   - Studios (50): studios|1|50
   - Stuntz (26): stuntz|1|26
   - Super Heroes DC (21): super-heroes-dc|1|21
-  - Super Heroes Marvel (56): super-heroes-marvel|1|56
-  - Super Mario (187): super-mario|1|187
+  - Super Heroes Marvel (58): super-heroes-marvel|1|58
+  - Super Mario (188): super-mario|1|188
   - Superman (10): superman|1|10
   - Supplemental (336): supplemental|1|336
   - System (50): system|1|50
-  - Tabletop Games and Puzzles (102): tabletop-games-and-puzzles|1|102
+  - Tabletop Games and Puzzles (105): tabletop-games-and-puzzles|1|105
   - Team GB (12): team-gb|1|12
-  - Technic (789): technic|1|789
+  - Technic (796): technic|1|796
   - Teenage Mutant Ninja Turtles (20): teenage-mutant-ninja-turtles|1|20
   - Thanksgiving (10): thanksgiving|1|10
   - The Hobbit (20): the-hobbit|1|20
@@ -450,7 +453,7 @@
   - Unitron (4): unitron|1|4
   - Universal Building Set (102): universal-building-set|1|102
   - Universe (2): universe|1|2
-  - Valentine (26): valentine|1|26
+  - Valentine (27): valentine|1|27
   - Value Packs (36): value-packs|1|36
   - Vehicle (31): vehicle|1|31
   - Video Games and Accessories (263): video-games-and-accessories|1|263
@@ -475,7 +478,7 @@
   optional: true
 - keyname: themes_brickset
   field_type: select
-  name: Filter by Themes – Brickset (175)
+  name: Filter by Themes – Brickset (176)
   description: <strong>Required:</strong> Select at least one theme, OR set a min/max year below. Only applicable when using Brickset as your data source.
   multiple: true
   options:
@@ -603,6 +606,7 @@
   - Quatro: Quatro
   - Racers: Racers
   - Rock Raiders: Rock Raiders
+  - SMART Play: SMART Play
   - Samsonite: Samsonite
   - Scala: Scala
   - Scooby-Doo: Scooby-Doo

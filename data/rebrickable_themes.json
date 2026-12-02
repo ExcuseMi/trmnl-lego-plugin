@@ -129,7 +129,7 @@
     "Bob the Builder : 31": "bob-the-builder|1|31"
   },
   {
-    "Botanicals : 67": "botanicals|1|67"
+    "Botanicals : 68": "botanicals|1|68"
   },
   {
     "Brick Sketches : 8": "brick-sketches|1|8"
@@ -138,7 +138,7 @@
     "BrickLink Designer Program : 73": "bricklink-designer-program|1|73"
   },
   {
-    "Brickheadz : 199": "brickheadz|1|199"
+    "Brickheadz : 202": "brickheadz|1|202"
   },
   {
     "Bricks & More : 67": "bricks-more|1|67"
@@ -174,19 +174,19 @@
     "Chinese Traditional Festivals : 37": "chinese-traditional-festivals|1|37"
   },
   {
-    "Christmas : 194": "christmas|1|194"
+    "Christmas : 195": "christmas|1|195"
   },
   {
     "Cities of Wonders : 10": "cities-of-wonders|1|10"
   },
   {
-    "City : 253": "city|1|253"
+    "City : 272": "city|1|272"
   },
   {
     "City Center : 21": "city-center|1|21"
   },
   {
-    "Classic : 79": "classic|1|79"
+    "Classic : 80": "classic|1|80"
   },
   {
     "Classic Basic : 52": "classic-basic|1|52"
@@ -228,13 +228,16 @@
     "Control Lab : 7": "control-lab|1|7"
   },
   {
-    "Creator : 224": "creator|1|224"
+    "Creator : 227": "creator|1|227"
   },
   {
-    "Creator 3-in-1 : 271": "creator-3-in-1|1|271"
+    "Creator 3-in-1 : 279": "creator-3-in-1|1|279"
   },
   {
     "Creator Expert : 46": "creator-expert|1|46"
+  },
+  {
+    "Cutelings : 6": "cutelings|1|6"
   },
   {
     "DC Comics : 8": "dc-comics|1|8"
@@ -285,13 +288,13 @@
     "Discovery : 6": "discovery|1|6"
   },
   {
-    "Disney : 71": "disney|1|71"
+    "Disney : 74": "disney|1|74"
   },
   {
     "Disney 100 : 22": "disney-100|1|22"
   },
   {
-    "Disney Princess : 139": "disney-princess|1|139"
+    "Disney Princess : 144": "disney-princess|1|144"
   },
   {
     "Disney Series 1 : 21": "disney-series-1|1|21"
@@ -321,7 +324,7 @@
     "Dungeons & Dragons : 16": "dungeons-dragons|1|16"
   },
   {
-    "Duplo : 109": "duplo|1|109"
+    "Duplo : 117": "duplo|1|117"
   },
   {
     "Duplo and Explore : 193": "duplo-and-explore|1|193"
@@ -393,19 +396,22 @@
     "Formula 1 Series 1 : 17": "formula-1-series-1|1|17"
   },
   {
+    "Formula 1 Series 2 : 2": "formula-1-series-2|1|2"
+  },
+  {
     "Fortnite : 15": "fortnite|1|15"
   },
   {
     "Freestyle : 64": "freestyle|1|64"
   },
   {
-    "Friends : 694": "friends|1|694"
+    "Friends : 703": "friends|1|703"
   },
   {
     "Fright Knights : 16": "fright-knights|1|16"
   },
   {
-    "Frozen : 36": "frozen|1|36"
+    "Frozen : 39": "frozen|1|39"
   },
   {
     "Fusion : 4": "fusion|1|4"
@@ -429,7 +435,7 @@
     "Gas Station : 6": "gas-station|1|6"
   },
   {
-    "Gear : 425": "gear|1|425"
+    "Gear : 427": "gear|1|427"
   },
   {
     "Gears : 9": "gears|1|9"
@@ -453,7 +459,7 @@
     "Harbor : 25": "harbor|1|25"
   },
   {
-    "Harry Potter : 201": "harry-potter|1|201"
+    "Harry Potter : 203": "harry-potter|1|203"
   },
   {
     "Harry Potter and Fantastic Beasts Series 1 : 25": "harry-potter-and-fantastic-beasts-series-1|1|25"
@@ -486,7 +492,7 @@
     "Hospital : 31": "hospital|1|31"
   },
   {
-    "Houseware : 462": "houseware|1|462"
+    "Houseware : 472": "houseware|1|472"
   },
   {
     "Hydronauts : 7": "hydronauts|1|7"
@@ -495,7 +501,7 @@
     "Ice Planet 2002 : 10": "ice-planet-2002|1|10"
   },
   {
-    "Icons : 90": "icons|1|90"
+    "Icons : 91": "icons|1|91"
   },
   {
     "Ideas Books : 120": "ideas-books|1|120"
@@ -552,7 +558,7 @@
     "KPop Demon Hunters : 1": "kpop-demon-hunters|1|1"
   },
   {
-    "Key Chain : 719": "key-chain|1|719"
+    "Key Chain : 720": "key-chain|1|720"
   },
   {
     "Kingdoms : 17": "kingdoms|1|17"
@@ -660,7 +666,7 @@
     "Mindstorms : 28": "mindstorms|1|28"
   },
   {
-    "Minecraft : 199": "minecraft|1|199"
+    "Minecraft : 207": "minecraft|1|207"
   },
   {
     "Mini : 1": "mini|1|1"
@@ -714,7 +720,7 @@
     "Ninja : 31": "ninja|1|31"
   },
   {
-    "Ninjago : 617": "ninjago|1|617"
+    "Ninjago : 626": "ninjago|1|626"
   },
   {
     "Non-fiction Books : 188": "non-fiction-books|1|188"
@@ -804,7 +810,7 @@
     "Princess Castle : 6": "princess-castle|1|6"
   },
   {
-    "Promotional : 221": "promotional|1|221"
+    "Promotional : 222": "promotional|1|222"
   },
   {
     "Protectors : 6": "protectors|1|6"
@@ -933,6 +939,9 @@
     "Series 3 Minifigures : 19": "series-3-minifigures|1|19"
   },
   {
+    "Series 30 Minifigures : 2": "series-30-minifigures|1|2"
+  },
+  {
     "Series 4 Minifigures : 19": "series-4-minifigures|1|19"
   },
   {
@@ -990,7 +999,7 @@
     "Space Port : 21": "space-port|1|21"
   },
   {
-    "Speed Champions : 116": "speed-champions|1|116"
+    "Speed Champions : 117": "speed-champions|1|117"
   },
   {
     "Speed Racer : 4": "speed-racer|1|4"
@@ -1002,13 +1011,13 @@
     "Speedorz : 30": "speedorz|1|30"
   },
   {
-    "Spider-Man : 120": "spider-man|1|120"
+    "Spider-Man : 122": "spider-man|1|122"
   },
   {
     "Spider-Man - Across the Spider-Verse : 17": "spider-man-across-the-spider-verse|1|17"
   },
   {
-    "Spidey and His Amazing Friends : 12": "spidey-and-his-amazing-friends|1|12"
+    "Spidey and His Amazing Friends : 14": "spidey-and-his-amazing-friends|1|14"
   },
   {
     "SpongeBob SquarePants : 14": "spongebob-squarepants|1|14"
@@ -1023,16 +1032,16 @@
     "Spyrius : 9": "spyrius|1|9"
   },
   {
-    "Star Wars : 1001": "star-wars|1|1001"
+    "Star Wars : 1004": "star-wars|1|1004"
   },
   {
-    "Stationery and Office Supplies : 720": "stationery-and-office-supplies|1|720"
+    "Stationery and Office Supplies : 722": "stationery-and-office-supplies|1|722"
   },
   {
     "Stingrays : 5": "stingrays|1|5"
   },
   {
-    "Storage : 168": "storage|1|168"
+    "Storage : 169": "storage|1|169"
   },
   {
     "Story Books : 374": "story-books|1|374"
@@ -1050,10 +1059,10 @@
     "Super Heroes DC : 21": "super-heroes-dc|1|21"
   },
   {
-    "Super Heroes Marvel : 56": "super-heroes-marvel|1|56"
+    "Super Heroes Marvel : 58": "super-heroes-marvel|1|58"
   },
   {
-    "Super Mario : 187": "super-mario|1|187"
+    "Super Mario : 188": "super-mario|1|188"
   },
   {
     "Superman : 10": "superman|1|10"
@@ -1065,13 +1074,13 @@
     "System : 50": "system|1|50"
   },
   {
-    "Tabletop Games and Puzzles : 102": "tabletop-games-and-puzzles|1|102"
+    "Tabletop Games and Puzzles : 105": "tabletop-games-and-puzzles|1|105"
   },
   {
     "Team GB : 12": "team-gb|1|12"
   },
   {
-    "Technic : 789": "technic|1|789"
+    "Technic : 796": "technic|1|796"
   },
   {
     "Teenage Mutant Ninja Turtles : 20": "teenage-mutant-ninja-turtles|1|20"
@@ -1194,7 +1203,7 @@
     "VIP Add-On Packs : 10": "vip-add-on-packs|1|10"
   },
   {
-    "Valentine : 26": "valentine|1|26"
+    "Valentine : 27": "valentine|1|27"
   },
   {
     "Value Packs : 36": "value-packs|1|36"
