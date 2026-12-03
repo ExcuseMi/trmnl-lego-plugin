@@ -3,7 +3,7 @@
 <!-- PLUGIN_STATS_START -->
 ## 🚀 TRMNL Plugin(s)
 
-*Last updated: 2026-12-02 00:44:19 UTC*
+*Last updated: 2026-12-03 05:55:29 UTC*
 
 
 ## <img src="assets/plugin-images/184371_icon.png" alt="Lego Sets icon" width="32"/> [Lego Sets](https://usetrmnl.com/recipes/184371)
@@ -17,7 +17,7 @@ Display LEGO® sets on your TRMNL device with powerful filtering options using c
 
 | Metric | Value |
 |--------|-------|
-| Installs | 17 |
+| Installs | 16 |
 | Forks | 2 |
 
 ---
