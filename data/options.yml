@@ -113,7 +113,7 @@
   - Chinese Traditional Festivals (37): chinese-traditional-festivals|1|37
   - Christmas (195): christmas|1|195
   - Cities of Wonders (10): cities-of-wonders|1|10
-  - City (272): city|1|272
+  - City (273): city|1|273
   - City Center (21): city-center|1|21
   - Classic (80): classic|1|80
   - Classic Basic (52): classic-basic|1|52
@@ -129,8 +129,8 @@
   - Constraction (16): constraction|1|16
   - Construction (124): construction|1|124
   - Control Lab (7): control-lab|1|7
-  - Creator (227): creator|1|227
-  - Creator 3-in-1 (279): creator-3-in-1|1|279
+  - Creator (225): creator|1|225
+  - Creator 3-in-1 (281): creator-3-in-1|1|281
   - Creator Expert (46): creator-expert|1|46
   - Cutelings (6): cutelings|1|6
   - Dark Forest (3): dark-forest|1|3
@@ -161,7 +161,7 @@
   - Dragon Knights (13): dragon-knights|1|13
   - Dreamzzz (65): dreamzzz|1|65
   - Dungeons & Dragons (16): dungeons-dragons|1|16
-  - Duplo (117): duplo|1|117
+  - Duplo (110): duplo|1|110
   - Duplo and Explore (193): duplo-and-explore|1|193
   - Early Creator (35): early-creator|1|35
   - Easter (58): easter|1|58
@@ -414,7 +414,7 @@
   - System (50): system|1|50
   - Tabletop Games and Puzzles (105): tabletop-games-and-puzzles|1|105
   - Team GB (12): team-gb|1|12
-  - Technic (796): technic|1|796
+  - Technic (797): technic|1|797
   - Teenage Mutant Ninja Turtles (20): teenage-mutant-ninja-turtles|1|20
   - Thanksgiving (10): thanksgiving|1|10
   - The Hobbit (20): the-hobbit|1|20
@@ -437,7 +437,7 @@
   - Throwbot Slizer (14): throwbot-slizer|1|14
   - Time Cruisers (9): time-cruisers|1|9
   - Toolo (13): toolo|1|13
-  - Town (416): town|1|416
+  - Town (423): town|1|423
   - Town Jr. (39): town-jr|1|39
   - Town Plan (32): town-plan|1|32
   - Toy Story (32): toy-story|1|32
@@ -478,7 +478,7 @@
   optional: true
 - keyname: themes_brickset
   field_type: select
-  name: Filter by Themes – Brickset (176)
+  name: Filter by Themes – Brickset (175)
   description: <strong>Required:</strong> Select at least one theme, OR set a min/max year below. Only applicable when using Brickset as your data source.
   multiple: true
   options:
@@ -657,7 +657,6 @@
   - World Racers: World Racers
   - Xtra: Xtra
   - Znap: Znap
-  - tbd: tbd
   help_text: Use <kbd>⌘</kbd>+<kbd>click</kbd> or <kbd>Ctrl</kbd>+<kbd>click</kbd> to select multiple themes.<br /><strong>You must select at least one theme OR specify a year range.</strong>
   optional: true
 - keyname: brickset_order_by

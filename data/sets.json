@@ -201863,11 +201863,11 @@
     "set_num": "10982-1",
     "name": "Fruit and Vegetable Tractor",
     "year": 2023,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 19,
     "img_url": "https://cdn.rebrickable.com/media/sets/10982-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "10983-1",
@@ -212493,11 +212493,11 @@
     "set_num": "10416-1",
     "name": "Caring for Animals at the Farm",
     "year": 2024,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 74,
     "img_url": "https://cdn.rebrickable.com/media/sets/10416-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "10417-1",
@@ -243854,7 +243854,7 @@
     "name": "Jurassic Park Jeep Wrangler",
     "year": 2026,
     "theme_id": 602,
-    "num_parts": 1926,
+    "num_parts": 1924,
     "img_url": "https://cdn.rebrickable.com/media/sets/77984-1.jpg",
     "theme": "Jurassic World",
     "parent_theme": ""
@@ -249963,21 +249963,21 @@
     "set_num": "11091-1",
     "name": "Baby Farm Animal Nursery",
     "year": 2027,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/11091-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "11092-1",
     "name": "Fire Station and Fire Truck with Ladder",
     "year": 2027,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/11092-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "11093-1",
@@ -249993,21 +249993,21 @@
     "set_num": "11094-1",
     "name": "Farm Animals at the Barn with Tractor",
     "year": 2027,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/11094-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "11096-1",
     "name": "3 in 1 Wild Animals with Babies",
     "year": 2027,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/11096-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "11098-1",
@@ -250033,11 +250033,11 @@
     "set_num": "11102-1",
     "name": "Airport: First Time Flying on an Airplane",
     "year": 2027,
-    "theme_id": 504,
+    "theme_id": 632,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/11102-1.jpg",
-    "theme": "Duplo",
-    "parent_theme": ""
+    "theme": "Town",
+    "parent_theme": "Duplo"
   },
   {
     "set_num": "11222-1",
@@ -250293,21 +250293,21 @@
     "set_num": "31395-1",
     "name": "Cute Animals: Baby Penguins",
     "year": 2027,
-    "theme_id": 22,
+    "theme_id": 672,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/31395-1.jpg",
-    "theme": "Creator",
-    "parent_theme": ""
+    "theme": "Creator 3-in-1",
+    "parent_theme": "Creator"
   },
   {
     "set_num": "31396-1",
     "name": "Magical Mermaid",
     "year": 2027,
-    "theme_id": 22,
+    "theme_id": 672,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/31396-1.jpg",
-    "theme": "Creator",
-    "parent_theme": ""
+    "theme": "Creator 3-in-1",
+    "parent_theme": "Creator"
   },
   {
     "set_num": "31397-1",
@@ -250546,6 +250546,16 @@
     "theme_id": 1,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/42247-1.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42248-1",
+    "name": "Ferrari F80",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42248-1.jpg",
     "theme": "Technic",
     "parent_theme": ""
   },
@@ -250876,6 +250886,16 @@
     "theme_id": 52,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60518-1.jpg",
+    "theme": "City",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "60519-1",
+    "name": "Ice Cream Truck",
+    "year": 2027,
+    "theme_id": 52,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/60519-1.jpg",
     "theme": "City",
     "parent_theme": ""
   },
