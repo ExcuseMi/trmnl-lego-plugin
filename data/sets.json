@@ -238650,6 +238650,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "40904-1",
+    "name": "Festive Gingerbread Lantern",
+    "year": 2026,
+    "theme_id": 22,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/40904-1.jpg",
+    "theme": "Creator",
+    "parent_theme": ""
+  },
+  {
     "set_num": "40905-1",
     "name": "Birthday Cupcake",
     "year": 2026,
@@ -241893,11 +241903,11 @@
     "set_num": "66822-1",
     "name": "Haunted Halloween Set",
     "year": 2026,
-    "theme_id": 22,
+    "theme_id": 230,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/66822-1.jpg",
-    "theme": "Creator",
-    "parent_theme": ""
+    "theme": "Halloween",
+    "parent_theme": "Seasonal"
   },
   {
     "set_num": "71051-0",
@@ -251053,11 +251063,11 @@
     "set_num": "67004-1",
     "name": "Epic Battle: Spider-Man vs Green Goblin",
     "year": 2027,
-    "theme_id": 696,
+    "theme_id": 706,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/67004-1.jpg",
-    "theme": "Super Heroes Marvel",
-    "parent_theme": ""
+    "theme": "Spider-Man",
+    "parent_theme": "Super Heroes Marvel"
   },
   {
     "set_num": "67005-1",
@@ -251113,11 +251123,11 @@
     "set_num": "67022-1",
     "name": "Spider-Man 3 Logo: 2in1",
     "year": 2027,
-    "theme_id": 696,
+    "theme_id": 706,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/67022-1.jpg",
-    "theme": "Super Heroes Marvel",
-    "parent_theme": ""
+    "theme": "Spider-Man",
+    "parent_theme": "Super Heroes Marvel"
   },
   {
     "set_num": "67023-1",
