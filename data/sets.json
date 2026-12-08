@@ -130294,7 +130294,7 @@
     "name": "Personalised Mosaic Portrait",
     "year": 2016,
     "theme_id": 277,
-    "num_parts": 4502,
+    "num_parts": 4702,
     "img_url": "https://cdn.rebrickable.com/media/sets/40179-1.jpg",
     "theme": "Mosaic",
     "parent_theme": "Sculptures"
@@ -210530,6 +210530,16 @@
     "parent_theme": "Seasonal"
   },
   {
+    "set_num": "6490364-1",
+    "name": "Together We Can",
+    "year": 2023,
+    "theme_id": 599,
+    "num_parts": 2,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6490364-1.jpg",
+    "theme": "LEGO Exclusive",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6491087-1",
     "name": "Dreamzzz: Discover the World of Your Wildest Dreams",
     "year": 2023,
@@ -234320,6 +234330,16 @@
     "parent_theme": "Seasonal"
   },
   {
+    "set_num": "6586965-1",
+    "name": "Play Day 2025 - Duck Marionette",
+    "year": 2025,
+    "theme_id": 599,
+    "num_parts": 86,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6586965-1.jpg",
+    "theme": "LEGO Exclusive",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6586973-1",
     "name": "I [Heart] LEGO Store Kraków Tile",
     "year": 2025,
@@ -250090,6 +250110,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "11391-1",
+    "name": "Clock Tower",
+    "year": 2027,
+    "theme_id": 155,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/11391-1.jpg",
+    "theme": "Modular Buildings",
+    "parent_theme": ""
+  },
+  {
     "set_num": "11392-1",
     "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
     "year": 2027,
@@ -250843,81 +250873,81 @@
     "set_num": "60513-1",
     "name": "Rides - The LEGO Van",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60513-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "60514-1",
     "name": "Rides - Garbage Recycling Truck",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60514-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "60515-1",
     "name": "Popcorn Tuk-Tuk",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60515-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "60516-1",
     "name": "Green Stunt Plane",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 53,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60516-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Airport",
+    "parent_theme": "City"
   },
   {
     "set_num": "60517-1",
     "name": "Dump Truck, Bulldozer & Cement Mixer",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 56,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60517-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Construction",
+    "parent_theme": "City"
   },
   {
     "set_num": "60518-1",
     "name": "Off-Road Truck",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 64,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60518-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Off-Road",
+    "parent_theme": "City"
   },
   {
     "set_num": "60519-1",
     "name": "Ice Cream Truck",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60519-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "60520-1",
     "name": "Panda Tour Bus",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60520-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "60521-1",
@@ -250973,31 +251003,31 @@
     "set_num": "60532-1",
     "name": "Police Car Chase",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 61,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60532-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Police",
+    "parent_theme": "City"
   },
   {
     "set_num": "60533-1",
     "name": "Police Helicopter Prison Break",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 61,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60533-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Police",
+    "parent_theme": "City"
   },
   {
     "set_num": "60534-1",
     "name": "Police Truck & Undercover Police Car",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 61,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60534-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Police",
+    "parent_theme": "City"
   },
   {
     "set_num": "60535-1",
@@ -251013,31 +251043,31 @@
     "set_num": "60536-1",
     "name": "High Speed Electric Passenger Train",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 66,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60536-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Trains",
+    "parent_theme": "City"
   },
   {
     "set_num": "60539-1",
     "name": "Interstellar Space Shuttle",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 793,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60539-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Space",
+    "parent_theme": "City"
   },
   {
     "set_num": "60541-1",
     "name": "Fire, Police & Construction Parade Truck",
     "year": 2027,
-    "theme_id": 52,
+    "theme_id": 63,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/60541-1.jpg",
-    "theme": "City",
-    "parent_theme": ""
+    "theme": "Traffic",
+    "parent_theme": "City"
   },
   {
     "set_num": "67001-1",
@@ -251837,6 +251867,26 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/9780241845882-1.jpg",
     "theme": "Story Books",
+    "parent_theme": "Books"
+  },
+  {
+    "set_num": "9780241845899-1",
+    "name": "Would You Rather? Christmas",
+    "year": 2027,
+    "theme_id": 757,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9780241845899-1.jpg",
+    "theme": "Ideas Books",
+    "parent_theme": "Books"
+  },
+  {
+    "set_num": "9780241845943-1",
+    "name": "Disney: Frozen: Playscenes",
+    "year": 2027,
+    "theme_id": 761,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9780241845943-1.jpg",
+    "theme": "Activity Books with LEGO Parts",
     "parent_theme": "Books"
   },
   {
