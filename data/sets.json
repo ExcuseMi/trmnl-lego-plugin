@@ -221590,6 +221590,26 @@
     "parent_theme": "Promotional"
   },
   {
+    "set_num": "6532690-1",
+    "name": "Reindeer",
+    "year": 2024,
+    "theme_id": 598,
+    "num_parts": 24,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6532690-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "6532691-1",
+    "name": "Gingerbread House",
+    "year": 2024,
+    "theme_id": 598,
+    "num_parts": 35,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6532691-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6532695-1",
     "name": "Tree",
     "year": 2024,
@@ -234334,7 +234354,7 @@
     "name": "Play Day 2025 - Duck Marionette",
     "year": 2025,
     "theme_id": 599,
-    "num_parts": 86,
+    "num_parts": 89,
     "img_url": "https://cdn.rebrickable.com/media/sets/6586965-1.jpg",
     "theme": "LEGO Exclusive",
     "parent_theme": ""
@@ -234714,7 +234734,7 @@
     "name": "Penguin Holiday",
     "year": 2025,
     "theme_id": 227,
-    "num_parts": 0,
+    "num_parts": 25,
     "img_url": "https://cdn.rebrickable.com/media/sets/6610129-1.jpg",
     "theme": "Christmas",
     "parent_theme": "Seasonal"
@@ -238674,7 +238694,7 @@
     "name": "Festive Gingerbread Lantern",
     "year": 2026,
     "theme_id": 22,
-    "num_parts": 0,
+    "num_parts": 126,
     "img_url": "https://cdn.rebrickable.com/media/sets/40904-1.jpg",
     "theme": "Creator",
     "parent_theme": ""
@@ -238804,7 +238824,7 @@
     "name": "Winter Snow Globe",
     "year": 2026,
     "theme_id": 227,
-    "num_parts": 228,
+    "num_parts": 231,
     "img_url": "https://cdn.rebrickable.com/media/sets/40918-1.jpg",
     "theme": "Christmas",
     "parent_theme": "Seasonal"
@@ -247580,12 +247600,32 @@
     "parent_theme": ""
   },
   {
+    "set_num": "6679942-1",
+    "name": "Santa",
+    "year": 2026,
+    "theme_id": 598,
+    "num_parts": 29,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6679942-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6680477-1",
     "name": "Soap Box Racer",
     "year": 2026,
     "theme_id": 598,
     "num_parts": 38,
     "img_url": "https://cdn.rebrickable.com/media/sets/6680477-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "6680479-1",
+    "name": "Dreidal",
+    "year": 2026,
+    "theme_id": 598,
+    "num_parts": 44,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6680479-1.jpg",
     "theme": "Promotional",
     "parent_theme": ""
   },
@@ -247616,6 +247656,16 @@
     "theme_id": 598,
     "num_parts": 150,
     "img_url": "https://cdn.rebrickable.com/media/sets/6681246-1.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "6685803-1",
+    "name": "Ugly Sweater",
+    "year": 2026,
+    "theme_id": 598,
+    "num_parts": 70,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6685803-1.jpg",
     "theme": "Promotional",
     "parent_theme": ""
   },
@@ -250130,6 +250180,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "11394-1",
+    "name": "French Bulldog Puppy",
+    "year": 2027,
+    "theme_id": 721,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/11394-1.jpg",
+    "theme": "Icons",
+    "parent_theme": ""
+  },
+  {
     "set_num": "11515-1",
     "name": "Peony Bouquet",
     "year": 2027,
@@ -250327,6 +250387,16 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/30758-1.jpg",
     "theme": "Super Mario",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "31222-1",
+    "name": "Vincent van Gogh – Almond Blossom",
+    "year": 2027,
+    "theme_id": 709,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/31222-1.jpg",
+    "theme": "LEGO Art",
     "parent_theme": ""
   },
   {
