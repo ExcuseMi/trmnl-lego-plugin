@@ -242564,7 +242564,7 @@
     "name": "Donkey Kong Arcade",
     "year": 2026,
     "theme_id": 690,
-    "num_parts": 1367,
+    "num_parts": 1371,
     "img_url": "https://cdn.rebrickable.com/media/sets/72051-1.jpg",
     "theme": "Super Mario",
     "parent_theme": ""
@@ -246090,6 +246090,26 @@
     "parent_theme": ""
   },
   {
+    "set_num": "5010882-1",
+    "name": "School Day Build and Play",
+    "year": 2026,
+    "theme_id": 761,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010882-1.jpg",
+    "theme": "Activity Books with LEGO Parts",
+    "parent_theme": "Books"
+  },
+  {
+    "set_num": "5010883-1",
+    "name": "Marvel Super Heroes: Spider-Man in Action",
+    "year": 2026,
+    "theme_id": 761,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010883-1.jpg",
+    "theme": "Activity Books with LEGO Parts",
+    "parent_theme": "Books"
+  },
+  {
     "set_num": "5010889-1",
     "name": "Printed Rolltop Backpack - Sunflower",
     "year": 2026,
@@ -246248,6 +246268,26 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/5010929-1.jpg",
     "theme": "Bags, Totes, & Luggage",
     "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5010930-1",
+    "name": "Minecraft: The End Adventure: Search & Find Sticker Activity",
+    "year": 2026,
+    "theme_id": 761,
+    "num_parts": 7,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010930-1.jpg",
+    "theme": "Activity Books with LEGO Parts",
+    "parent_theme": "Books"
+  },
+  {
+    "set_num": "5010931-1",
+    "name": "Duplo: Number Train",
+    "year": 2026,
+    "theme_id": 759,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010931-1.jpg",
+    "theme": "Story Books",
+    "parent_theme": "Books"
   },
   {
     "set_num": "5011029-1",
@@ -249430,16 +249470,6 @@
     "parent_theme": "Books"
   },
   {
-    "set_num": "9780241785973-1",
-    "name": "Duplo: Number Train",
-    "year": 2026,
-    "theme_id": 759,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9780241785973-1.jpg",
-    "theme": "Story Books",
-    "parent_theme": "Books"
-  },
-  {
     "set_num": "9780241785980-1",
     "name": "Duplo: Bluey: Flat Pack",
     "year": 2026,
@@ -249620,32 +249650,12 @@
     "parent_theme": "Books"
   },
   {
-    "set_num": "9780794454425-1",
-    "name": "School Day Build and Play",
-    "year": 2026,
-    "theme_id": 761,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9780794454425-1.jpg",
-    "theme": "Activity Books with LEGO Parts",
-    "parent_theme": "Books"
-  },
-  {
     "set_num": "9780794454449-1",
     "name": "Harry Potter: Build and Play Magic of Hogwarts",
     "year": 2026,
     "theme_id": 761,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/9780794454449-1.jpg",
-    "theme": "Activity Books with LEGO Parts",
-    "parent_theme": "Books"
-  },
-  {
-    "set_num": "9780794454463-1",
-    "name": "Marvel Super Heroes: Spider-Man in Action",
-    "year": 2026,
-    "theme_id": 761,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9780794454463-1.jpg",
     "theme": "Activity Books with LEGO Parts",
     "parent_theme": "Books"
   },
@@ -254447,7 +254457,7 @@
   },
   {
     "fig_num": "fig-000317",
-    "name": "Lillie, Christmas Sweater, Red Skirt",
+    "name": "Lily, Christmas Sweater, Red Skirt",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-000317.jpg",
     "theme": "",
@@ -272127,7 +272137,7 @@
   },
   {
     "fig_num": "fig-002662",
-    "name": "Lillie, White Jacket, Sand Blue Trousers, Chef's Hat",
+    "name": "Lily, White Jacket, Sand Blue Trousers, Chef's Hat",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-002662.jpg",
     "theme": "",
@@ -272471,7 +272481,7 @@
   },
   {
     "fig_num": "fig-002706",
-    "name": "Lillie, White Jacket, Dark Pink Trousers, Chef's Hat",
+    "name": "Lily, White Jacket, Dark Pink Trousers, Chef's Hat",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-002706.jpg",
     "theme": "",
