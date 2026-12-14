@@ -21334,7 +21334,7 @@
     "name": "Metro Park & Service Tower",
     "year": 1988,
     "theme_id": 67,
-    "num_parts": 631,
+    "num_parts": 627,
     "img_url": "https://cdn.rebrickable.com/media/sets/6394-1.jpg",
     "theme": "Classic Town",
     "parent_theme": "Town"
@@ -98234,7 +98234,7 @@
     "name": "Star Striker",
     "year": 2012,
     "theme_id": 112,
-    "num_parts": 89,
+    "num_parts": 88,
     "img_url": "https://cdn.rebrickable.com/media/sets/9094-1.jpg",
     "theme": "Racers",
     "parent_theme": ""
@@ -245364,7 +245364,7 @@
     "name": "The Mandalorian and Grogu",
     "year": 2026,
     "theme_id": 158,
-    "num_parts": 140,
+    "num_parts": 144,
     "img_url": "https://cdn.rebrickable.com/media/sets/5010305-1.jpg",
     "theme": "Star Wars",
     "parent_theme": ""
@@ -251266,6 +251266,126 @@
     "theme_id": 802,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-0.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-1",
+    "name": "Spring Elf",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-1.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-2",
+    "name": "Florist",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-2.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-3",
+    "name": "Champion Knight",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-3.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-4",
+    "name": "Spa Customer",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-4.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-5",
+    "name": "Cyber Samurai",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-5.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-6",
+    "name": "Neo Drifter",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-6.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-7",
+    "name": "Kaiju Crab Monster",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-7.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-8",
+    "name": "Gondola Fan",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-8.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-9",
+    "name": "Treehouse Defender",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-9.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-10",
+    "name": "Teddy Bear Fan",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-10.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-12",
+    "name": "Gameshow Host",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-12.jpg",
+    "theme": "Series 30 Minifigures",
+    "parent_theme": "Collectible Minifigures"
+  },
+  {
+    "set_num": "71054-13",
+    "name": "Series 30 - Complete - All Sets",
+    "year": 2027,
+    "theme_id": 802,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/71054-13.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
   },
