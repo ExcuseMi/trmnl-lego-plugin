@@ -208600,6 +208600,16 @@
     "parent_theme": "City"
   },
   {
+    "set_num": "2000482-1",
+    "name": "FLL Discover Trophy",
+    "year": 2023,
+    "theme_id": 398,
+    "num_parts": 18,
+    "img_url": "https://cdn.rebrickable.com/media/sets/2000482-1/185641.jpg",
+    "theme": "FIRST LEGO League",
+    "parent_theme": ""
+  },
+  {
     "set_num": "3467702-1",
     "name": "Harry Potter: Time to Play!",
     "year": 2023,
