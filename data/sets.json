@@ -213853,11 +213853,11 @@
     "set_num": "40700-1",
     "name": "Winter Holiday Train",
     "year": 2024,
-    "theme_id": 227,
+    "theme_id": 22,
     "num_parts": 294,
     "img_url": "https://cdn.rebrickable.com/media/sets/40700-1/148134.jpg",
-    "theme": "Christmas",
-    "parent_theme": "Seasonal"
+    "theme": "Creator",
+    "parent_theme": ""
   },
   {
     "set_num": "40701-1",
@@ -236195,7 +236195,7 @@
     "year": 2025,
     "theme_id": 503,
     "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/5060373579980-1/160044.jpg",
+    "img_url": "https://cdn.rebrickable.com/media/sets/5060373579980-1/185680.jpg",
     "theme": "Key Chain",
     "parent_theme": "Gear"
   },
@@ -237798,6 +237798,16 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/21598-1/172145.jpg",
     "theme": "Minecraft",
     "parent_theme": ""
+  },
+  {
+    "set_num": "24110-1",
+    "name": "Surprise Bauble Gift 2026",
+    "year": 2026,
+    "theme_id": 738,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/24110-1/185662.jpg",
+    "theme": "Seasonal",
+    "parent_theme": "Gear"
   },
   {
     "set_num": "30712-1",
@@ -244330,6 +244340,136 @@
     "parent_theme": ""
   },
   {
+    "set_num": "115886-1",
+    "name": "Dubai Pen - Red",
+    "year": 2026,
+    "theme_id": 739,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115886-1/185679.jpg",
+    "theme": "Stationery and Office Supplies",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115888-1",
+    "name": "Dubai Pen - Nougat",
+    "year": 2026,
+    "theme_id": 739,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115888-1/185678.jpg",
+    "theme": "Stationery and Office Supplies",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115890-1",
+    "name": "Dubai Magnet - Guy",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115890-1/185665.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115891-1",
+    "name": "Dubai Magnet - Lady Yellow",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115891-1/185668.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115892-1",
+    "name": "Dubai Magnet - Couple Red",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115892-1/185666.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115894-1",
+    "name": "Dubai Magnet - Red Heart",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115894-1/185669.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115895-1",
+    "name": "Dubai Magnet - Orange Festival",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115895-1/185670.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115896-1",
+    "name": "Dubai Magnet - Beige Festival",
+    "year": 2026,
+    "theme_id": 734,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115896-1/185671.jpg",
+    "theme": "Magnets",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115897-1",
+    "name": "Dubai Passport Holder",
+    "year": 2026,
+    "theme_id": 501,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115897-1/185672.jpg",
+    "theme": "Gear",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "115899-1",
+    "name": "Dubai Adult Cap",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115899-1/185673.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115901-1",
+    "name": "Dubai Tote Bag",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115901-1/185674.jpg",
+    "theme": "Bags, Totes, & Luggage",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115902-1",
+    "name": "Dubai Water Bottle - Red",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115902-1/185676.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "115903-1",
+    "name": "Dubai Water Bottle - Yellow",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/115903-1/185677.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
     "set_num": "122509-1",
     "name": "Guard with Incubator",
     "year": 2026,
@@ -244497,6 +244637,46 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/171310-1/179487.jpg",
     "theme": "Plush Toys",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "261413-1",
+    "name": "Today I Feel Shopping Bag (Blue)",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/261413-1/185682.jpg",
+    "theme": "Bags, Totes, & Luggage",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "261414-1",
+    "name": "Botanical Shopping Bag",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/261414-1/185681.jpg",
+    "theme": "Bags, Totes, & Luggage",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "261415-1",
+    "name": "Minifigures Shopping Bag (Red)",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/261415-1/185684.jpg",
+    "theme": "Bags, Totes, & Luggage",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "261416-1",
+    "name": "Christmas Shopping Bag",
+    "year": 2026,
+    "theme_id": 777,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/261416-1/185683.jpg",
+    "theme": "Bags, Totes, & Luggage",
     "parent_theme": "Gear"
   },
   {
@@ -252188,6 +252368,26 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/9781797248042-1/181560.jpg",
     "theme": "Stationery and Office Supplies",
     "parent_theme": "Gear"
+  },
+  {
+    "set_num": "9789002289484-1",
+    "name": "Magische Drakenverhalen: De Legende van Yinglong",
+    "year": 2027,
+    "theme_id": 759,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9789002289484-1/185689.jpg",
+    "theme": "Story Books",
+    "parent_theme": "Books"
+  },
+  {
+    "set_num": "9789002289491-1",
+    "name": "Magische Drakenverhalen: De Legende van Wawel",
+    "year": 2027,
+    "theme_id": 759,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9789002289491-1/185688.jpg",
+    "theme": "Story Books",
+    "parent_theme": "Books"
   },
   {
     "fig_num": "fig-000001",
