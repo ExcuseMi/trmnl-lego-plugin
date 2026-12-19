@@ -240250,6 +240250,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "50028-1",
+    "name": "Year of the Goat",
+    "year": 2026,
+    "theme_id": 779,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg",
+    "theme": "Chinese (Lunar) New Year",
+    "parent_theme": "Seasonal"
+  },
+  {
     "set_num": "51241-1",
     "name": "Lloyd Small Plush Minifigure",
     "year": 2026,
@@ -245118,6 +245128,16 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/5009866-1/166220.jpg",
     "theme": "Houseware",
     "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5009898-2",
+    "name": "Minifigure Shaped Cushion",
+    "year": 2026,
+    "theme_id": 301,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg",
+    "theme": "Other",
+    "parent_theme": ""
   },
   {
     "set_num": "5009934-1",
