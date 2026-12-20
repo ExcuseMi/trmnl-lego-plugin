@@ -245133,11 +245133,11 @@
     "set_num": "5009898-2",
     "name": "Minifigure Shaped Cushion",
     "year": 2026,
-    "theme_id": 301,
+    "theme_id": 733,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/5009898-2/185696.jpg",
-    "theme": "Other",
-    "parent_theme": ""
+    "theme": "Houseware",
+    "parent_theme": "Gear"
   },
   {
     "set_num": "5009934-1",
@@ -348995,7 +348995,7 @@
   },
   {
     "fig_num": "fig-013704",
-    "name": "Eeyeore, Bow",
+    "name": "Eeyore, Bow",
     "num_parts": 2,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-013704/122406.jpg",
     "theme": "",

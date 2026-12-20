@@ -218,7 +218,7 @@
   - Homemaker (32): homemaker|1|32
   - Horizon Adventures (1): horizon-adventures|1|1
   - Hospital (31): hospital|1|31
-  - Houseware (474): houseware|1|474
+  - Houseware (475): houseware|1|475
   - Hydronauts (7): hydronauts|1|7
   - Ice Planet 2002 (10): ice-planet-2002|1|10
   - Icons (92): icons|1|92
@@ -299,7 +299,7 @@
   - Off-Road (14): off-road|1|14
   - One Piece (17): one-piece|1|17
   - Orient Expedition (22): orient-expedition|1|22
-  - Other (112): other|1|112
+  - Other (111): other|1|111
   - Outback (5): outback|1|5
   - Overwatch (9): overwatch|1|9
   - Paradisa (18): paradisa|1|18
@@ -478,7 +478,7 @@
   optional: true
 - keyname: themes_brickset
   field_type: select
-  name: Filter by Themes – Brickset (175)
+  name: Filter by Themes – Brickset (176)
   description: <strong>Required:</strong> Select at least one theme, OR set a min/max year below. Only applicable when using Brickset as your data source.
   multiple: true
   options:
@@ -657,6 +657,7 @@
   - World Racers: World Racers
   - Xtra: Xtra
   - Znap: Znap
+  - '{Undefined}': '{Undefined}'
   help_text: Use <kbd>⌘</kbd>+<kbd>click</kbd> or <kbd>Ctrl</kbd>+<kbd>click</kbd> to select multiple themes.<br /><strong>You must select at least one theme OR specify a year range.</strong>
   optional: true
 - keyname: brickset_order_by
