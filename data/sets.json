@@ -18164,7 +18164,7 @@
     "name": "Mobile Police Truck",
     "year": 1986,
     "theme_id": 67,
-    "num_parts": 84,
+    "num_parts": 78,
     "img_url": "https://cdn.rebrickable.com/media/sets/6450-1/9819.jpg",
     "theme": "Classic Town",
     "parent_theme": "Town"
@@ -233594,7 +233594,7 @@
     "name": "ReCreate Activity Cards: Castle",
     "year": 2025,
     "theme_id": 741,
-    "num_parts": 26,
+    "num_parts": 25,
     "img_url": "https://cdn.rebrickable.com/media/sets/5010358-1/156398.jpg",
     "theme": "Tabletop Games and Puzzles",
     "parent_theme": "Gear"
@@ -239490,6 +239490,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "42686-1-s1",
+    "name": "Toy Bunny Ride",
+    "year": 2026,
+    "theme_id": 494,
+    "num_parts": 69,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42686-1-s1/185833.jpg",
+    "theme": "Friends",
+    "parent_theme": ""
+  },
+  {
     "set_num": "42687-1",
     "name": "Liann's Family House",
     "year": 2026,
@@ -243566,6 +243576,56 @@
     "theme_id": 246,
     "num_parts": 764,
     "img_url": "https://cdn.rebrickable.com/media/sets/76467-1/164125.jpg",
+    "theme": "Harry Potter",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "76469-1-s1",
+    "name": "Dobby’s Wicked Trainer",
+    "year": 2026,
+    "theme_id": 246,
+    "num_parts": 17,
+    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg",
+    "theme": "Harry Potter",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "76469-1-s2",
+    "name": "Tom Riddle's Diary and Sock",
+    "year": 2026,
+    "theme_id": 246,
+    "num_parts": 14,
+    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg",
+    "theme": "Harry Potter",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "76469-1-s3",
+    "name": "Skele-Gro Potion Bottle",
+    "year": 2026,
+    "theme_id": 246,
+    "num_parts": 10,
+    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg",
+    "theme": "Harry Potter",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "76469-1-s5",
+    "name": "The Slytherin Locket",
+    "year": 2026,
+    "theme_id": 246,
+    "num_parts": 7,
+    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg",
+    "theme": "Harry Potter",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "76469-1-s6",
+    "name": "Fork",
+    "year": 2026,
+    "theme_id": 246,
+    "num_parts": 8,
+    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg",
     "theme": "Harry Potter",
     "parent_theme": ""
   },
@@ -247701,7 +247761,7 @@
   },
   {
     "set_num": "6669168-1",
-    "name": "Sports Car",
+    "name": "Race Car",
     "year": 2026,
     "theme_id": 408,
     "num_parts": 54,
@@ -249460,6 +249520,166 @@
     "parent_theme": "Gear"
   },
   {
+    "set_num": "32281447533-1",
+    "name": "Gray Star Wars Duvet Set - 3 Piece Twin",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447533-1/185818.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447540-1",
+    "name": "Gray Star Wars Duvet Set - 4 Piece Full",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447540-1/185816.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447557-1",
+    "name": "Gray Star Wars Duvet Set - 4 Piece Queen",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447557-1/185817.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447564-1",
+    "name": "Blue Star Wars Duvet Set - 5 Piece Twin",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447564-1/185826.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447571-1",
+    "name": "Blue Star Wars Duvet Set - 7 Piece Full",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447571-1/185825.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447588-1",
+    "name": "Blue Star Wars Duvet Set - 7 Piece Queen",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447588-1/185824.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447656-1",
+    "name": "Blue Kids Plush Throw Travel Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447656-1/185812.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447663-1",
+    "name": "Blue Kids Plush Throw Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447663-1/185804.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447670-1",
+    "name": "Large Blue Kids Plush Throw Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447670-1/185810.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447687-1",
+    "name": "White Kids Plush Throw Travel Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447687-1/185808.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447694-1",
+    "name": "White Kids Plush Throw Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447694-1/185822.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447700-1",
+    "name": "Large White Kids Plush Throw Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447700-1/185823.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447748-1",
+    "name": "Green Kids Plush Throw Travel Blanket",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447748-1/185830.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447809-1",
+    "name": "Teal Duvet Set - 3 Piece Twin",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447809-1/185829.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447816-1",
+    "name": "Teal Duvet Set - 4 Piece Full",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447816-1/185827.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "32281447823-1",
+    "name": "Teal Duvet Set - 4 Piece Queen",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/32281447823-1/185828.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
     "set_num": "601101900138-1",
     "name": "Sweatshirt - Pink and White",
     "year": 2026,
@@ -250086,26 +250306,6 @@
     "theme_id": 741,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/9788325348137-1/170634.jpg",
-    "theme": "Tabletop Games and Puzzles",
-    "parent_theme": "Gear"
-  },
-  {
-    "set_num": "9788325348304-1",
-    "name": "ReCreate Activity Cards: Vehicles",
-    "year": 2026,
-    "theme_id": 741,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9788325348304-1/170645.jpg",
-    "theme": "Tabletop Games and Puzzles",
-    "parent_theme": "Gear"
-  },
-  {
-    "set_num": "9788325348311-1",
-    "name": "Ninjago: Dragons Rising: ReCreate Activity Cards: Ninja in Action",
-    "year": 2026,
-    "theme_id": 741,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9788325348311-1/170646.jpg",
     "theme": "Tabletop Games and Puzzles",
     "parent_theme": "Gear"
   },
@@ -251504,7 +251704,7 @@
     "name": "Spring Elf",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 7,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-1/185401.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251514,7 +251714,7 @@
     "name": "Florist",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 11,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-2/185404.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251524,7 +251724,7 @@
     "name": "Champion Knight",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 10,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-3/185407.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251534,7 +251734,7 @@
     "name": "Spa Customer",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 9,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-4/185410.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251544,7 +251744,7 @@
     "name": "Cyber Samurai",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 7,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-5/185413.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251554,7 +251754,7 @@
     "name": "Neo Drifter",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 8,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-6/185416.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251564,7 +251764,7 @@
     "name": "Kaiju Crab Monster",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 10,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-7/185419.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251574,7 +251774,7 @@
     "name": "Gondola Fan",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 8,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-8/185422.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251584,7 +251784,7 @@
     "name": "Treehouse Defender",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 8,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-9/185425.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251594,7 +251794,7 @@
     "name": "Teddy Bear Fan",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 9,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-10/185428.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -251604,7 +251804,7 @@
     "name": "Gameshow Host",
     "year": 2027,
     "theme_id": 802,
-    "num_parts": 0,
+    "num_parts": 7,
     "img_url": "https://cdn.rebrickable.com/media/sets/71054-12/185432.jpg",
     "theme": "Series 30 Minifigures",
     "parent_theme": "Collectible Minifigures"
@@ -271807,7 +272007,7 @@
     "fig_num": "fig-002563",
     "name": "Radia with White Cap",
     "num_parts": 4,
-    "img_url": "https://cdn.rebrickable.com/media/sets/fig-002563/82386.jpg",
+    "img_url": "",
     "theme": "",
     "parent_theme": ""
   },
@@ -367896,6 +368096,110 @@
     "name": "Pilot, Black Jacket, Dark Tan Legs, Dark Blue Helmet",
     "num_parts": 5,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-018297/183044.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018362",
+    "name": "Spring Elf",
+    "num_parts": 5,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018362/185746.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018363",
+    "name": "Florist",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018363/185750.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018364",
+    "name": "Champion Knight",
+    "num_parts": 6,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018364/185751.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018365",
+    "name": "Gameshow Host",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018365/185756.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018366",
+    "name": "Dog Agility Trainer",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018366/185763.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018367",
+    "name": "Teddy Bear Fan",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018367/185767.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018368",
+    "name": "Baby, Bear Costume",
+    "num_parts": 2,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018368/185768.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018369",
+    "name": "Treehouse Defender",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018369/185774.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018370",
+    "name": "Gondola Fan",
+    "num_parts": 5,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018370/185800.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018371",
+    "name": "Kaiju Crab Monster",
+    "num_parts": 6,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018371/185779.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018372",
+    "name": "Neo Drifter",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018372/185786.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018373",
+    "name": "Cyber Samurai",
+    "num_parts": 5,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018373/185789.jpg",
+    "theme": "",
+    "parent_theme": ""
+  },
+  {
+    "fig_num": "fig-018374",
+    "name": "Spa Customer",
+    "num_parts": 4,
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-018374/185798.jpg",
     "theme": "",
     "parent_theme": ""
   }
