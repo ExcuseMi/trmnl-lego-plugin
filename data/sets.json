@@ -55680,6 +55680,36 @@
     "parent_theme": "Educational and Dacta"
   },
   {
+    "set_num": "4151850-1",
+    "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 1 : Gali Nuva & Kopaka Nuva",
+    "year": 2002,
+    "theme_id": 501,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/4151850-1/185852.jpg",
+    "theme": "Gear",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "4151851-1",
+    "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 2 : Onua Nuva & Lewa Nuva",
+    "year": 2002,
+    "theme_id": 501,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/4151851-1/185853.jpg",
+    "theme": "Gear",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "4151852-1",
+    "name": "Bionicle Toa Nuva Reconstruct Trading Card Game 3 : Pohatu Nuva & Tahu Nuva",
+    "year": 2002,
+    "theme_id": 501,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/4151852-1/185854.jpg",
+    "theme": "Gear",
+    "parent_theme": ""
+  },
+  {
     "set_num": "4168037-1",
     "name": "Belville Clock",
     "year": 2002,
@@ -196903,10 +196933,10 @@
     "set_num": "4002022-1",
     "name": "10 Years Of Friendship",
     "year": 2022,
-    "theme_id": 494,
+    "theme_id": 599,
     "num_parts": 1211,
     "img_url": "https://cdn.rebrickable.com/media/sets/4002022-1/115278.jpg",
-    "theme": "Friends",
+    "theme": "LEGO Exclusive",
     "parent_theme": ""
   },
   {
@@ -198478,6 +198508,16 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/5007766-1/119341.jpg",
     "theme": "Ideas Books",
     "parent_theme": "Books"
+  },
+  {
+    "set_num": "5007810-1",
+    "name": "Elf Key Light",
+    "year": 2022,
+    "theme_id": 503,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5007810-1/165786.jpg",
+    "theme": "Key Chain",
+    "parent_theme": "Gear"
   },
   {
     "set_num": "5007811-1",
@@ -224054,7 +224094,7 @@
     "name": "Shelby Cobra 427 S/C",
     "year": 2025,
     "theme_id": 721,
-    "num_parts": 1248,
+    "num_parts": 1249,
     "img_url": "https://cdn.rebrickable.com/media/sets/10357-1/157798.jpg",
     "theme": "Icons",
     "parent_theme": ""
@@ -233595,7 +233635,7 @@
     "year": 2025,
     "theme_id": 741,
     "num_parts": 25,
-    "img_url": "https://cdn.rebrickable.com/media/sets/5010358-1/156398.jpg",
+    "img_url": "https://cdn.rebrickable.com/media/sets/5010358-1/185884.jpg",
     "theme": "Tabletop Games and Puzzles",
     "parent_theme": "Gear"
   },
@@ -239044,7 +239084,7 @@
     "name": "Prosperity Lion",
     "year": 2026,
     "theme_id": 686,
-    "num_parts": 0,
+    "num_parts": 411,
     "img_url": "https://cdn.rebrickable.com/media/sets/40976-1/182853.jpg",
     "theme": "Chinese Traditional Festivals",
     "parent_theme": ""
@@ -239486,16 +239526,6 @@
     "theme_id": 494,
     "num_parts": 668,
     "img_url": "https://cdn.rebrickable.com/media/sets/42686-1/165118.jpg",
-    "theme": "Friends",
-    "parent_theme": ""
-  },
-  {
-    "set_num": "42686-1-s1",
-    "name": "Toy Bunny Ride",
-    "year": 2026,
-    "theme_id": 494,
-    "num_parts": 69,
-    "img_url": "https://cdn.rebrickable.com/media/sets/42686-1-s1/185833.jpg",
     "theme": "Friends",
     "parent_theme": ""
   },
@@ -240264,7 +240294,7 @@
     "name": "Year of the Goat",
     "year": 2026,
     "theme_id": 779,
-    "num_parts": 0,
+    "num_parts": 167,
     "img_url": "https://cdn.rebrickable.com/media/sets/50028-1/185704.jpg",
     "theme": "Chinese (Lunar) New Year",
     "parent_theme": "Seasonal"
@@ -243580,56 +243610,6 @@
     "parent_theme": ""
   },
   {
-    "set_num": "76469-1-s1",
-    "name": "Dobby’s Wicked Trainer",
-    "year": 2026,
-    "theme_id": 246,
-    "num_parts": 17,
-    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s1/185836.jpg",
-    "theme": "Harry Potter",
-    "parent_theme": ""
-  },
-  {
-    "set_num": "76469-1-s2",
-    "name": "Tom Riddle's Diary and Sock",
-    "year": 2026,
-    "theme_id": 246,
-    "num_parts": 14,
-    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s2/185839.jpg",
-    "theme": "Harry Potter",
-    "parent_theme": ""
-  },
-  {
-    "set_num": "76469-1-s3",
-    "name": "Skele-Gro Potion Bottle",
-    "year": 2026,
-    "theme_id": 246,
-    "num_parts": 10,
-    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s3/185840.jpg",
-    "theme": "Harry Potter",
-    "parent_theme": ""
-  },
-  {
-    "set_num": "76469-1-s5",
-    "name": "The Slytherin Locket",
-    "year": 2026,
-    "theme_id": 246,
-    "num_parts": 7,
-    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s5/185842.jpg",
-    "theme": "Harry Potter",
-    "parent_theme": ""
-  },
-  {
-    "set_num": "76469-1-s6",
-    "name": "Fork",
-    "year": 2026,
-    "theme_id": 246,
-    "num_parts": 8,
-    "img_url": "https://cdn.rebrickable.com/media/sets/76469-1-s6/185843.jpg",
-    "theme": "Harry Potter",
-    "parent_theme": ""
-  },
-  {
     "set_num": "76470-1",
     "name": "Enchanted Flying Ford Anglia",
     "year": 2026,
@@ -244054,7 +244034,7 @@
     "name": "Auspicious Pixiu Under Fortune Tree",
     "year": 2026,
     "theme_id": 686,
-    "num_parts": 0,
+    "num_parts": 879,
     "img_url": "https://cdn.rebrickable.com/media/sets/80122-1/182863.jpg",
     "theme": "Chinese Traditional Festivals",
     "parent_theme": ""
@@ -244064,7 +244044,7 @@
     "name": "Spring Festival Voyage",
     "year": 2026,
     "theme_id": 686,
-    "num_parts": 0,
+    "num_parts": 1529,
     "img_url": "https://cdn.rebrickable.com/media/sets/80123-1/182884.jpg",
     "theme": "Chinese Traditional Festivals",
     "parent_theme": ""
@@ -244537,6 +244517,16 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/115903-1/185677.jpg",
     "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "117390-1",
+    "name": "Lego Bag",
+    "year": 2026,
+    "theme_id": 731,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/117390-1/185855.jpg",
+    "theme": "Bag and Luggage Tags",
     "parent_theme": "Gear"
   },
   {
@@ -246660,6 +246650,76 @@
     "parent_theme": "Gear"
   },
   {
+    "set_num": "5011142-1",
+    "name": "Nike Air Force 1 Low LV8 x LEGO® Collection – Pre-School",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011142-1/185897.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011143-1",
+    "name": "Nike Air Force 1 Low LV8 x LEGO® Collection – Grade School",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011143-1/185902.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011148-1",
+    "name": "Nike x LEGO Collection Hoodie",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011148-1/185898.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011149-1",
+    "name": "Nike x LEGO Collection Big Kids’ Cargo Pants",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011149-1/185899.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011150-1",
+    "name": "Nike x LEGO Collection 365 T-Shirt – Yellow",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011150-1/185903.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011151-1",
+    "name": "Nike x LEGO Collection Hoodie 365 – Gamma Blue",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011151-1/185900.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "5011152-1",
+    "name": "Nike x LEGO Collection Hoodie 365 – Copa",
+    "year": 2026,
+    "theme_id": 799,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011152-1/185901.jpg",
+    "theme": "Clothing & Footwear",
+    "parent_theme": "Gear"
+  },
+  {
     "set_num": "5011153-1",
     "name": "Nike x LEGO Collection Varsity Elite Backpack",
     "year": 2026,
@@ -246878,6 +246938,16 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/5011215-1/181590.jpg",
     "theme": "Gear",
     "parent_theme": ""
+  },
+  {
+    "set_num": "5011317-1",
+    "name": "LEGO Ideas Godzilla Poster",
+    "year": 2026,
+    "theme_id": 736,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5011317-1/183350.jpg",
+    "theme": "Posters and Art Prints",
+    "parent_theme": "Gear"
   },
   {
     "set_num": "6518176-1",
@@ -251260,6 +251330,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "43036-1",
+    "name": "Lamine Yamal – Football Highlights",
+    "year": 2027,
+    "theme_id": 787,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/43036-1/185896.jpg",
+    "theme": "Editions",
+    "parent_theme": ""
+  },
+  {
     "set_num": "43057-1",
     "name": "F1 Race Week Calendar 2027",
     "year": 2027,
@@ -251607,6 +251687,16 @@
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/67002-1/184049.jpg",
     "theme": "Spider-Man",
+    "parent_theme": "Super Heroes Marvel"
+  },
+  {
+    "set_num": "67003-1",
+    "name": "Mech Battle: Doctor Doom vs. Thor",
+    "year": 2027,
+    "theme_id": 702,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/67003-1/185856.jpg",
+    "theme": "Avengers",
     "parent_theme": "Super Heroes Marvel"
   },
   {
