@@ -100574,7 +100574,7 @@
     "name": "The Goblin King Battle",
     "year": 2012,
     "theme_id": 562,
-    "num_parts": 840,
+    "num_parts": 841,
     "img_url": "https://cdn.rebrickable.com/media/sets/79010-1/2222.jpg",
     "theme": "The Hobbit",
     "parent_theme": "The Hobbit and Lord of the Rings"
@@ -250210,6 +250210,16 @@
     "parent_theme": "Books"
   },
   {
+    "set_num": "9781615957194-1",
+    "name": "Fantastic Tales of Dragons: Yinglong Dragon",
+    "year": 2026,
+    "theme_id": 759,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9781615957194-1/185934.jpg",
+    "theme": "Story Books",
+    "parent_theme": "Books"
+  },
+  {
     "set_num": "9781797240299-1",
     "name": "Easter Egg Hunt Puzzle",
     "year": 2026,
@@ -250368,6 +250378,16 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/9781837252176-1/171145.jpg",
     "theme": "Activity Books with LEGO Parts",
     "parent_theme": "Books"
+  },
+  {
+    "set_num": "9781837252367-1",
+    "name": "North Pole Adventures",
+    "year": 2026,
+    "theme_id": 497,
+    "num_parts": 16,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9781837252367-1/185893.jpg",
+    "theme": "Books",
+    "parent_theme": ""
   },
   {
     "set_num": "9788325348137-1",
@@ -251126,6 +251146,96 @@
     "theme_id": 1,
     "num_parts": 0,
     "img_url": "https://cdn.rebrickable.com/media/sets/42243-0/184437.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-1",
+    "name": "Bulldozer",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-1/185961.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-2",
+    "name": "Forage Havester",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-2/185967.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-3",
+    "name": "Round Bale Lifter",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-3/185973.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-4",
+    "name": "Grapple Skidder",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-4/185971.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-5",
+    "name": "Tractor with Round Baler",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-5/185972.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-6",
+    "name": "Forest Havester",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-6/185962.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-7",
+    "name": "Forest Forwarder",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-7/185964.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-8",
+    "name": "Combine Havester",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-8/185963.jpg",
+    "theme": "Technic",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "42243-9",
+    "name": "Mighty Machines Series 1 - Complete - All Sets",
+    "year": 2027,
+    "theme_id": 1,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/42243-9/185085.jpg",
     "theme": "Technic",
     "parent_theme": ""
   },
@@ -252640,6 +252750,16 @@
     "parent_theme": "Books"
   },
   {
+    "set_num": "9781615957187-1",
+    "name": "Fantastic Tales of Dragons: Wawel Dragon",
+    "year": 2027,
+    "theme_id": 759,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/9781615957187-1/185933.jpg",
+    "theme": "Story Books",
+    "parent_theme": "Books"
+  },
+  {
     "set_num": "9781797243153-1",
     "name": "Mystery Minifigure Mini Puzzle (Springtime Edition) - 12 Pack",
     "year": 2027,
@@ -252688,26 +252808,6 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/9781797248042-1/181560.jpg",
     "theme": "Stationery and Office Supplies",
     "parent_theme": "Gear"
-  },
-  {
-    "set_num": "9789002289484-1",
-    "name": "Magische Drakenverhalen: De Legende van Yinglong",
-    "year": 2027,
-    "theme_id": 759,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9789002289484-1/185689.jpg",
-    "theme": "Story Books",
-    "parent_theme": "Books"
-  },
-  {
-    "set_num": "9789002289491-1",
-    "name": "Magische Drakenverhalen: De Legende van Wawel",
-    "year": 2027,
-    "theme_id": 759,
-    "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/9789002289491-1/185688.jpg",
-    "theme": "Story Books",
-    "parent_theme": "Books"
   },
   {
     "fig_num": "fig-000001",

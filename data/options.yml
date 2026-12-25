@@ -49,7 +49,7 @@
   optional: true
 - keyname: themes_rebrickable
   field_type: select
-  name: Filter by Themes – Rebrickable (421)
+  name: Filter by Themes – Rebrickable (422)
   description: Select one or more themes to display. Only applicable when using Rebrickable as your data source.
   multiple: true
   options:
@@ -96,6 +96,7 @@
   - Bluey (12): bluey|1|12
   - Boat (21): boat|1|21
   - Bob the Builder (31): bob-the-builder|1|31
+  - Books (1): books|1|1
   - Botanicals (68): botanicals|1|68
   - Brick Sketches (8): brick-sketches|1|8
   - Brickheadz (202): brickheadz|1|202
@@ -414,7 +415,7 @@
   - System (50): system|1|50
   - Tabletop Games and Puzzles (103): tabletop-games-and-puzzles|1|103
   - Team GB (12): team-gb|1|12
-  - Technic (797): technic|1|797
+  - Technic (806): technic|1|806
   - Teenage Mutant Ninja Turtles (20): teenage-mutant-ninja-turtles|1|20
   - Thanksgiving (10): thanksgiving|1|10
   - The Hobbit (20): the-hobbit|1|20
