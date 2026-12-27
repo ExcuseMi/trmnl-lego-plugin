@@ -49,7 +49,7 @@
   optional: true
 - keyname: themes_rebrickable
   field_type: select
-  name: Filter by Themes – Rebrickable (422)
+  name: Filter by Themes – Rebrickable (421)
   description: Select one or more themes to display. Only applicable when using Rebrickable as your data source.
   multiple: true
   options:
@@ -59,7 +59,7 @@
   - 9V (69): 9v|1|69
   - Action Wheelers (9): action-wheelers|1|9
   - Activity Books (240): activity-books|1|240
-  - Activity Books with LEGO Parts (431): activity-books-with-lego-parts|1|431
+  - Activity Books with LEGO Parts (432): activity-books-with-lego-parts|1|432
   - Advent (5): advent|1|5
   - Agents (13): agents|1|13
   - Airlines (16): airlines|1|16
@@ -88,7 +88,7 @@
   - Batman (137): batman|1|137
   - Belville (84): belville|1|84
   - Ben 10 (6): ben-10|1|6
-  - Bionicle (402): bionicle|1|402
+  - Bionicle (396): bionicle|1|396
   - Black Falcons (7): black-falcons|1|7
   - Black Knights (14): black-knights|1|14
   - Blacktron I (7): blacktron-i|1|7
@@ -96,7 +96,6 @@
   - Bluey (12): bluey|1|12
   - Boat (21): boat|1|21
   - Bob the Builder (31): bob-the-builder|1|31
-  - Books (1): books|1|1
   - Botanicals (68): botanicals|1|68
   - Brick Sketches (8): brick-sketches|1|8
   - Brickheadz (202): brickheadz|1|202
@@ -200,7 +199,7 @@
   - Galidor (20): galidor|1|20
   - Games (46): games|1|46
   - Gas Station (6): gas-station|1|6
-  - Gear (432): gear|1|432
+  - Gear (438): gear|1|438
   - Gears (9): gears|1|9
   - Ghostbusters (2): ghostbusters|1|2
   - Gravity Games (10): gravity-games|1|10
@@ -250,7 +249,7 @@
   - Learning at Home (4): learning-at-home|1|4
   - Legends of Chima (96): legends-of-chima|1|96
   - LEGO Art (27): lego-art|1|27
-  - LEGO Brand Store (167): lego-brand-store|1|167
+  - LEGO Brand Store (170): lego-brand-store|1|170
   - LEGO Exclusive (75): lego-exclusive|1|75
   - LEGO Ideas and CUUSOO (100): lego-ideas-and-cuusoo|1|100
   - LEGO Originals (19): lego-originals|1|19
