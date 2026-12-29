@@ -251600,6 +251600,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "50038-1",
+    "name": "Parakeets on Floral Branch",
+    "year": 2027,
+    "theme_id": 22,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/50038-1/186116.jpg",
+    "theme": "Creator",
+    "parent_theme": ""
+  },
+  {
     "set_num": "53894-1",
     "name": "Watercolor Set",
     "year": 2027,
@@ -355819,7 +355829,7 @@
   },
   {
     "fig_num": "fig-014721",
-    "name": " Duncan Idaho",
+    "name": "Duncan Idaho",
     "num_parts": 4,
     "img_url": "https://cdn.rebrickable.com/media/sets/fig-014721/150426.jpg",
     "theme": "",
