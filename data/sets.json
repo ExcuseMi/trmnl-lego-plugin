@@ -28710,6 +28710,16 @@
     "parent_theme": "Train"
   },
   {
+    "set_num": "5092-1",
+    "name": "Sleeping Bags",
+    "year": 1994,
+    "theme_id": 443,
+    "num_parts": 2,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5092-1/186129.jpg",
+    "theme": "Service Packs",
+    "parent_theme": ""
+  },
+  {
     "set_num": "5121-1",
     "name": "Decorated Elements",
     "year": 1994,
@@ -219624,7 +219634,7 @@
     "name": "Brick Cross",
     "year": 2024,
     "theme_id": 719,
-    "num_parts": 3050,
+    "num_parts": 3049,
     "img_url": "https://cdn.rebrickable.com/media/sets/910034-1/141473.jpg",
     "theme": "BrickLink Designer Program",
     "parent_theme": ""
@@ -247910,6 +247920,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "6675223-1",
+    "name": "Princess Peach’s Castle",
+    "year": 2026,
+    "theme_id": 598,
+    "num_parts": 55,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6675223-1/186156.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6675835-1",
     "name": "I [Heart] LEGO Store Norwich Tile",
     "year": 2026,
@@ -251830,6 +251850,16 @@
     "parent_theme": "City"
   },
   {
+    "set_num": "66839-1",
+    "name": "F1 Collector's Pack",
+    "year": 2027,
+    "theme_id": 601,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/66839-1/186128.jpg",
+    "theme": "Speed Champions",
+    "parent_theme": ""
+  },
+  {
     "set_num": "67001-1",
     "name": "Spider-Man vs. Demogoblin",
     "year": 2027,
@@ -252650,12 +252680,32 @@
     "parent_theme": ""
   },
   {
+    "set_num": "6675220-1",
+    "name": "Tropical Parrot",
+    "year": 2027,
+    "theme_id": 598,
+    "num_parts": 41,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6675220-1/186158.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
     "set_num": "6675226-1",
     "name": "Father's Day Frame",
     "year": 2027,
     "theme_id": 598,
     "num_parts": 27,
     "img_url": "https://cdn.rebrickable.com/media/sets/6675226-1/179658.jpg",
+    "theme": "Promotional",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "6675229-1",
+    "name": "Ferrari F80",
+    "year": 2027,
+    "theme_id": 598,
+    "num_parts": 50,
+    "img_url": "https://cdn.rebrickable.com/media/sets/6675229-1/186154.jpg",
     "theme": "Promotional",
     "parent_theme": ""
   },
