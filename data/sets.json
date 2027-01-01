@@ -21334,7 +21334,7 @@
     "name": "Metro Park & Service Tower",
     "year": 1988,
     "theme_id": 67,
-    "num_parts": 627,
+    "num_parts": 628,
     "img_url": "https://cdn.rebrickable.com/media/sets/6394-1/55747.jpg",
     "theme": "Classic Town",
     "parent_theme": "Town"
@@ -22278,6 +22278,26 @@
     "img_url": "https://cdn.rebrickable.com/media/sets/5085-1/17100.jpg",
     "theme": "Train",
     "parent_theme": "Service Packs"
+  },
+  {
+    "set_num": "5095-1",
+    "name": "Fence",
+    "year": 1989,
+    "theme_id": 443,
+    "num_parts": 5,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5095-1/186170.jpg",
+    "theme": "Service Packs",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "5096-1",
+    "name": "Brick 2 x 2, Millwing",
+    "year": 1989,
+    "theme_id": 443,
+    "num_parts": 2,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5096-1/186173.jpg",
+    "theme": "Service Packs",
+    "parent_theme": ""
   },
   {
     "set_num": "5108-1",
@@ -27320,6 +27340,16 @@
     "parent_theme": ""
   },
   {
+    "set_num": "5093-1",
+    "name": "Battery Train with Polarity Switch",
+    "year": 1993,
+    "theme_id": 443,
+    "num_parts": 5,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5093-1/186168.jpg",
+    "theme": "Service Packs",
+    "parent_theme": ""
+  },
+  {
     "set_num": "5120-1",
     "name": "Polarity Switch",
     "year": 1993,
@@ -28716,6 +28746,16 @@
     "theme_id": 443,
     "num_parts": 2,
     "img_url": "https://cdn.rebrickable.com/media/sets/5092-1/186129.jpg",
+    "theme": "Service Packs",
+    "parent_theme": ""
+  },
+  {
+    "set_num": "5094-1",
+    "name": "Window and Shower Curtain",
+    "year": 1994,
+    "theme_id": 443,
+    "num_parts": 3,
+    "img_url": "https://cdn.rebrickable.com/media/sets/5094-1/186169.jpg",
     "theme": "Service Packs",
     "parent_theme": ""
   },
@@ -233831,10 +233871,10 @@
   },
   {
     "set_num": "6551694-1",
-    "name": "LEGO Masters Torso - Black and White",
+    "name": "LEGO Masters Minifig",
     "year": 2025,
     "theme_id": 598,
-    "num_parts": 1,
+    "num_parts": 3,
     "img_url": "https://cdn.rebrickable.com/media/sets/6551694-1/175451.jpg",
     "theme": "Promotional",
     "parent_theme": ""
@@ -237370,6 +237410,26 @@
     "parent_theme": ""
   },
   {
+    "set_num": "16437-1",
+    "name": "Blue Astronaut Minifigure Light",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/16437-1/183885.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "16438-1",
+    "name": "Minifigure Light",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/16438-1/183870.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
     "set_num": "16444-1",
     "name": "Playing Cards in Tin",
     "year": 2026,
@@ -237455,7 +237515,7 @@
     "year": 2026,
     "theme_id": 733,
     "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/16593-1/183871.jpg",
+    "img_url": "https://cdn.rebrickable.com/media/sets/16593-1/186165.jpg",
     "theme": "Houseware",
     "parent_theme": "Gear"
   },
@@ -237515,7 +237575,17 @@
     "year": 2026,
     "theme_id": 733,
     "num_parts": 0,
-    "img_url": "https://cdn.rebrickable.com/media/sets/16776-1/183880.jpg",
+    "img_url": "https://cdn.rebrickable.com/media/sets/16776-1/186163.jpg",
+    "theme": "Houseware",
+    "parent_theme": "Gear"
+  },
+  {
+    "set_num": "16817-1",
+    "name": "Alien Book Light",
+    "year": 2026,
+    "theme_id": 733,
+    "num_parts": 0,
+    "img_url": "https://cdn.rebrickable.com/media/sets/16817-1/186167.jpg",
     "theme": "Houseware",
     "parent_theme": "Gear"
   },
@@ -243394,7 +243464,7 @@
     "name": "Super Heroes Marvel Advent Calendar 2026",
     "year": 2026,
     "theme_id": 751,
-    "num_parts": 316,
+    "num_parts": 317,
     "img_url": "https://cdn.rebrickable.com/media/sets/76340-1/171859.jpg",
     "theme": "Marvel",
     "parent_theme": "Advent"
@@ -247264,7 +247334,7 @@
     "name": "Lightsaber",
     "year": 2026,
     "theme_id": 158,
-    "num_parts": 43,
+    "num_parts": 44,
     "img_url": "https://cdn.rebrickable.com/media/sets/6626053-1/169383.jpg",
     "theme": "Star Wars",
     "parent_theme": ""
@@ -251281,7 +251351,7 @@
   },
   {
     "set_num": "42243-9",
-    "name": "Mighty Machines Series 1 - Complete - All Sets",
+    "name": "Mighty Machines Series 2 - Complete - All Sets",
     "year": 2027,
     "theme_id": 1,
     "num_parts": 0,
@@ -321825,7 +321895,7 @@
     "fig_num": "fig-009285",
     "name": "Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses, No Back Print",
     "num_parts": 4,
-    "img_url": "https://cdn.rebrickable.com/media/sets/fig-009285/109744.jpg",
+    "img_url": "https://cdn.rebrickable.com/media/sets/fig-009285/111000.jpg",
     "theme": "",
     "parent_theme": ""
   },
@@ -340727,9 +340797,9 @@
   },
   {
     "fig_num": "fig-012304",
-    "name": "Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses",
+    "name": "Man, Blue Jacket with Orange Stripes, Dark Blue Legs, Red Cap, Sunglasses, Back Printing",
     "num_parts": 4,
-    "img_url": "https://cdn.rebrickable.com/media/sets/fig-012304/111000.jpg",
+    "img_url": "",
     "theme": "",
     "parent_theme": ""
   },
